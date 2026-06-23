@@ -1,0 +1,8 @@
+{
+"name": "hangaon-ai-server",
+"version": "1.0.0",
+"dependencies": {
+"@google/generative-ai": "^0.11.0",
+"@supabase/supabase-js": "^2.43.0"
+}
+}
